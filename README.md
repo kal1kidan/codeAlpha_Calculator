@@ -30,7 +30,8 @@ This project was developed as the **second task** of my **@CodeAlpha Internship*
 
 ## 🖼️ Sneak Peek  
 
-![Calculator App Screenshot](.image/calc.png))
+![Calculator App Screenshot](image
+/calc.png)
   
 ---
 
@@ -67,3 +68,4 @@ This project was built as part of my **CodeAlpha Internship** and **#100DaysOfCo
 ---
 
 ⭐ *Built with passion, code, and a little bit of caffeine.* ☕  
+
